@@ -1,3 +1,5 @@
+// Jogo de Trunfo em C - nível mestre
+
 #include <stdio.h>
 
 int main()
